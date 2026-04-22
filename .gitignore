@@ -1,0 +1,24 @@
+# Python / Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Mac OS
+.DS_Store
+
+# API Keys & Secrets (絶対に公開してはいけないファイル)
+.env
+credentials.json
+token*.json
+
+# Personal Data & Memory (個人のタスクや記憶データ)
+config.json
+tasks.json
+reminders.json
+aliases.json
+knowledge.txt
+
+# Logs
+bot.log
+nohup.out
+*.bak
