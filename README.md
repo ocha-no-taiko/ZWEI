@@ -36,7 +36,7 @@ Gemini 2.5 Flashの高度な推論能力と、Google Workspace（Gmail, Calendar
 
 ### 2. インストール
 ```bash
-git clone https://github.com/your-username/ZWEI.git
+git clone https://github.com/ocha-no-taiko/ZWEI.git
 cd ZWEI
 python3 -m venv venv
 source venv/bin/activate
